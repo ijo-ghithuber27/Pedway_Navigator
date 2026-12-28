@@ -1,0 +1,9 @@
+streamlit
+geopandas
+folium
+streamlit-folium
+pandas
+numpy
+networkx
+shapely
+streamlit-js-eval
