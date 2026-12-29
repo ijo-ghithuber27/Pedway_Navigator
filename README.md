@@ -37,7 +37,7 @@ Raw municipal GeoJSON line data isn't immediately routable out of the box. This 
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/ijo-ghithuber27/Pedway_Navigator.git](https://github.com/ijo-ghithuber27/Pedway_Navigator.git)
+git clone https://github.com/ijo-ghithuber27/Pedway_Navigator.git
 cd Pedway_Navigator
 ```
 
