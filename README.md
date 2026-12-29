@@ -5,6 +5,21 @@ An Interactive Web Map for **Chicago Pedway System** based on OpenStreetMap with
 Hosted in Streamlit Community Cloud:
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pedwaynavigator.streamlit.app)
 
+<table>
+  <tr>
+    <th align="center">Desktop View</th>
+    <th align="center">Mobile View</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/Screenshot Desktop.jpeg" width="550" alt="Desktop View" />
+    </td>
+    <td align="center">
+      <img src="screenshots/Screenshot Mobile.png" width="220" alt="Mobile View" />
+    </td>
+  </tr>
+</table>
+
 ## Features
 
 - **Interactive Map with Color-Codes:** Distinguishes **Underground** (blue), **Indoor** (green), and **Surface** (orange) Pedway segments with hover tooltips.
